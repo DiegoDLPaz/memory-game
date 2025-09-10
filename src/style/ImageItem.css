@@ -1,0 +1,15 @@
+#image-container{
+    border: 2px solid black;
+    border-radius: 1em;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+img{
+    border-top-left-radius: 0.9em;
+    border-top-right-radius: 0.9em;
+}
+
+#image-container:hover{
+    transform: scale(1.03);
+}
